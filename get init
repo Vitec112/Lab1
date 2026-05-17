@@ -1,0 +1,16 @@
+file:F:/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:F:/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:F:/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:F:/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:F:/Git/etc/gitconfig	filter.lfs.required=true
+file:F:/Git/etc/gitconfig	http.sslbackend=schannel
+file:F:/Git/etc/gitconfig	core.autocrlf=true
+file:F:/Git/etc/gitconfig	core.fscache=true
+file:F:/Git/etc/gitconfig	core.symlinks=false
+file:F:/Git/etc/gitconfig	pull.rebase=false
+file:F:/Git/etc/gitconfig	credential.helper=manager
+file:F:/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:F:/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/admin/.gitconfig	core.editor="F:\Microsoft VS Code\bin\code" --wait
+file:C:/Users/admin/.gitconfig	user.name=Vitec112
+file:C:/Users/admin/.gitconfig	user.email=vitabezdennij@gmail.com
